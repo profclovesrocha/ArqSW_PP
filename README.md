@@ -4,3 +4,9 @@
 - Estudantes:
   Eduardo Cadiz,
   Alysson Rychard
+
+  # Tecnologias Utilizadas
+  - Mojo / Python: https://mojolang.org/
+  - Javascript e Typescript
+ 
+  # TechBot 
