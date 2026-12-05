@@ -3,3 +3,4 @@
 - Prof. Mentor Cloves Rocha
 - Estudantes:
   Eduardo Cadiz
+  Alysson Rychard
