@@ -3,7 +3,8 @@
 - Prof. Mentor Cloves Rocha
 - Estudantes:
   Eduardo Cadiz,
-  Alysson Rychard
+  Alysson Rychard,
+  Luís Felipe
 
   # Tecnologias Utilizadas
   - Mojo / Python: https://mojolang.org/
