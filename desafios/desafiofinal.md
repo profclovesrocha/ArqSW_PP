@@ -5,7 +5,7 @@ https://share.gemini.google/viFzg3Z0mtdf
 
 * **Instituição:** Faculdade ESUDA — Pós-Graduação (Especialização em Engenharia de Software, Inteligência Artificial e IoT)
 * **Disciplina:** Arquitetura de Software Avançada e Padrões de Projeto
-* **Repositório de Referência:** `https://github.com/educadiz/techbot-desfio2`
+* **Repositório de Referência:** `[01] https://github.com/profclovesrocha/ArqSW_PP/ [02] https://github.com/educadiz/techbot-desfio2`
 * **Escopo:** Auditoria e Correções do Desafio 2 $\rightarrow$ Arquitetura de Referência para o Desafio Final
 
 > **Nota Metodológica:** Como o repositório `educadiz/techbot-desfio2` encontra-se configurado como privado ou ainda não indexado externamente para inspeção direta dos arquivos, esta revisão consolida: (1) a **auditoria técnica dos pontos críticos e correções obrigatórias** esperadas na transição do Desafio 2, e (2) o **aprofundamento completo de arquitetura avançada** exigido para atingir o nível máximo de avaliação no Desafio Final. Caso deseje uma auditoria linha a linha de classes específicas, basta colar os trechos no chat para refinarmos diretamente sobre o seu código.
